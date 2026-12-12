@@ -1,0 +1,15 @@
+/* Keep fixed-width architecture diagrams readable on narrow screens. */
+.architecture-ascii {
+  overflow-x: auto;
+  max-width: 100%;
+  margin: 1rem 0 2rem;
+}
+.architecture-ascii pre {
+  white-space: pre;
+  min-width: 900px;
+  line-height: 1.25;
+}
+.mermaid {
+  overflow-x: auto;
+  max-width: 100%;
+}

@@ -1,0 +1,70 @@
+site_name: Raspberry Pi CM5 NanoCluster
+site_description: CM5 기반 Diskless Edge Cluster 구축 및 학습 기록
+site_url: https://jaeyong1.github.io/raspberrypi-nanocluster/
+repo_url: https://github.com/jaeyong1/raspberrypi-nanocluster
+repo_name: raspberrypi-nanocluster
+
+theme:
+  name: readthedocs
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_css:
+  - assets/stylesheets/extra.css
+
+extra_javascript:
+  - https://unpkg.com/mermaid@11/dist/mermaid.min.js
+  - assets/javascripts/mermaid-init.js
+
+nav:
+  - 홈: index.md
+  - 아키텍처: architecture/index.md
+  - 하드웨어:
+      - 구성 및 사양: hardware/overview.md
+      - 구매 목록: hardware/bom.md
+      - 사진 추가 가이드: hardware/photos.md
+  - 시작하기:
+      - 준비 사항: getting-started/prerequisites.md
+  - 노드 구축:
+      - 단품 노드 물리 설치: setup/physical-install.md
+      - USB Boot와 EEPROM: setup/eeprom-rpiboot.md
+      - Node 01 구축: setup/node01.md
+      - Node 02 Headless 구축: setup/node02-headless.md
+  - 서버 구성:
+      - TFTP: services/tftp.md
+      - NFS: services/nfs.md
+  - 운영:
+      - Windows 배치 파일: operations/windows-scripts.md
+      - 명령어 사전: commands/reference.md
+  - 성능 측정:
+      - Node 01 벤치마크: benchmark/node01.md
+  - 모니터링:
+      - 중앙 모니터링 설계: monitoring/architecture.md
+  - 문제 해결: troubleshooting/index.md
+  - 로드맵: roadmap/index.md
+  - 테마 미리보기: theme-preview.md
+  - 실험 로그: lab-log/index.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/jaeyong1/raspberrypi-nanocluster
